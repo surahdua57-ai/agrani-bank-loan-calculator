@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrani Bank Loan Calculator – EMI Calculator Bangladesh</title>
+<meta name="description" content="Free Agrani Bank Loan Calculator: calculate monthly EMI, total interest and total payment for Agrani Bank personal loan, home loan, any purpose loan and more. Current interest rates 2026, reducing-balance EMI formula, year-by-year repayment schedule.">
+<meta name="keywords" content="Agrani Bank loan calculator, Agrani Bank EMI calculator, Agrani Bank personal loan interest rate, Agrani Bank home loan, loan EMI calculator Bangladesh, Agrani Bank loan interest rate 2026">
+<meta name="robots" content="index, follow">
+<meta name="author" content="AutoCalc">
+<link rel="canonical" href="https://surahdua57-ai.github.io/agrani-bank-loan-calculator/">
+<meta property="og:title" content="Agrani Bank Loan Calculator – EMI Calculator Bangladesh">
+<meta property="og:description" content="Calculate your Agrani Bank loan EMI instantly. Personal loan 13.40%, home loan 13.40%, any purpose loan 14.40%. Free online EMI calculator with full repayment schedule.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surahdua57-ai.github.io/agrani-bank-loan-calculator/">
+<meta name="theme-color" content="#0b5d2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0b5d2e; --green-dark:#084521; --green-light:#e8f5ec; --green-mid:#16a34a;
+  --ink:#1a2e22; --muted:#5b6b60; --line:#dce8df; --card:#ffffff; --bg:#f4f8f5;
+  --gold:#f59e0b; --red:#dc2626;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter','Hind Siliguri',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header.site{background:linear-gradient(135deg,var(--green-dark),var(--green) 55%,#0f7a3d);color:#fff;padding:26px 16px 34px;text-align:center}
+header.site .badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:4px 14px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+header.site h1{font-size:clamp(1.5rem,5vw,2.3rem);font-weight:800;line-height:1.25;max-width:720px;margin:0 auto 8px}
+header.site p{opacity:.92;font-size:15px;max-width:640px;margin:0 auto}
+main{max-width:960px;margin:-18px auto 0;padding:0 14px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(11,93,46,.08);padding:22px;margin-bottom:22px}
+.card h2{font-size:1.25rem;color:var(--green-dark);margin-bottom:4px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+label .hint{font-weight:400;color:var(--muted);font-size:12.5px}
+select,input[type=number]{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:12px;font-size:16px;font-family:inherit;background:#fff;color:var(--ink);outline:none;transition:border-color .2s}
+select:focus,input[type=number]:focus{border-color:var(--green-mid)}
+input[type=range]{width:100%;accent-color:var(--green);margin-top:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.seg{display:flex;background:var(--green-light);border-radius:10px;padding:4px;gap:4px;margin-top:6px}
+.seg button{flex:1;border:none;background:transparent;padding:8px;border-radius:8px;font-weight:600;font-size:14px;cursor:pointer;color:var(--green-dark);font-family:inherit}
+.seg button.active{background:var(--green);color:#fff}
+.loan-info{background:var(--green-light);border-left:4px solid var(--green);border-radius:10px;padding:12px 14px;margin-top:16px;font-size:14px;color:#234d31}
+.loan-info b{color:var(--green-dark)}
+.results{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;border-radius:18px;padding:24px 20px;text-align:center}
+.results .emi-label{font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.results .emi{font-size:clamp(2rem,8vw,2.9rem);font-weight:800;margin:4px 0 2px}
+.results .emi small{font-size:1.1rem;font-weight:600}
+.results .per{opacity:.85;font-size:13.5px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.result-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px}
+.result-box .v{font-size:1.25rem;font-weight:700}
+.result-box .l{font-size:12.5px;opacity:.85}
+.split{margin-top:20px;text-align:left}
+.split .bar{display:flex;height:18px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.25)}
+.split .bar .p{background:#fff}
+.split .bar .i{background:var(--gold)}
+.split .legend{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;flex-wrap:wrap;gap:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{background:var(--green-light);color:var(--green-dark);font-weight:700}
+tr:last-child td{border-bottom:none}
+.table-wrap{overflow-x:auto}
+.disclaimer{background:#fff8e6;border:1px solid #fde68a;border-left:4px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:13.5px;color:#6b4e00;margin-top:18px}
+article.tool-article h2{font-size:1.45rem;color:var(--green-dark);margin:26px 0 10px;padding-top:8px}
+article.tool-article h3{font-size:1.12rem;color:var(--green);margin:20px 0 8px}
+article.tool-article p{margin-bottom:12px;color:#33463a}
+article.tool-article ul,article.tool-article ol{margin:0 0 14px 22px;color:#33463a}
+article.tool-article li{margin-bottom:6px}
+article.tool-article table{margin:10px 0 16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:14px 16px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--green-dark);font-size:15px}
+.faq details p{margin-top:8px;color:#33463a;font-size:14.5px}
+footer.site{text-align:center;color:var(--muted);font-size:13px;padding:20px 16px 34px}
+footer.site a{color:var(--green);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <span class="badge">Agrani Bank PLC &bull; Bangladesh</span>
+  <h1>Agrani Bank Loan Calculator</h1>
+  <p>Calculate your monthly EMI, total interest and total payment instantly — personal loan, home loan, any purpose loan and more.</p>
+</header>
+
+<main>
+  <!-- ============ CALCULATOR ============ -->
+  <section class="card" aria-label="Loan calculator">
+    <h2>EMI Calculator</h2>
+    <p class="sub">Enter your loan details below. Results update live as you type.</p>
+
+    <label for="loanType">Loan Type</label>
+    <select id="loanType"></select>
+
+    <div class="loan-info" id="loanInfo"></div>
+
+    <label for="amount">Loan Amount (BDT) <span class="hint" id="amountHint"></span></label>
+    <input type="number" id="amount" min="10000" step="1000" value="500000">
+    <input type="range" id="amountRange" min="50000" max="2000000" step="10000" value="500000" aria-label="Loan amount slider">
+
+    <div class="row">
+      <div>
+        <label for="rate">Annual Interest Rate (%)</label>
+        <input type="number" id="rate" min="0" max="30" step="0.01" value="13.40">
+      </div>
+      <div>
+        <label>Tenure</label>
+        <div class="seg" role="group" aria-label="Tenure unit">
+          <button type="button" id="tenureYearsBtn" class="active">Years</button>
+          <button type="button" id="tenureMonthsBtn">Months</button>
+        </div>
+      </div>
+    </div>
+
+    <label for="tenure">Tenure <span class="hint" id="tenureHint"></span></label>
+    <input type="number" id="tenure" min="1" step="1" value="3">
+    <input type="range" id="tenureRange" min="1" max="60" step="1" value="36" aria-label="Tenure slider">
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section class="results" aria-label="Results">
+    <div class="emi-label">Monthly EMI</div>
+    <div class="emi"><small>৳</small> <span id="emiOut">—</span></div>
+    <div class="per" id="perOut"></div>
+    <div class="result-grid">
+      <div class="result-box"><div class="v">৳ <span id="principalOut">—</span></div><div class="l">Loan Amount (Principal)</div></div>
+      <div class="result-box"><div class="v">৳ <span id="interestOut">—</span></div><div class="l">Total Interest</div></div>
+      <div class="result-box"><div class="v">৳ <span id="totalOut">—</span></div><div class="l">Total Payment</div></div>
+      <div class="result-box"><div class="v"><span id="monthsOut">—</span> months</div><div class="l">Repayment Period</div></div>
+    </div>
+    <div class="split">
+      <div class="bar" role="img" aria-label="Principal versus interest split">
+        <div class="p" id="barP" style="width:82%"></div>
+        <div class="i" id="barI" style="width:18%"></div>
+      </div>
+      <div class="legend">
+        <span><span class="dot" style="background:#fff"></span>Principal <b id="pctP">82%</b></span>
+        <span><span class="dot" style="background:#f59e0b"></span>Interest <b id="pctI">18%</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AMORTISATION ============ -->
+  <section class="card" aria-label="Repayment schedule">
+    <h2>Year-by-Year Repayment Schedule</h2>
+    <p class="sub">How much principal and interest you pay each year, and the remaining balance.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Year</th><th>Principal Paid</th><th>Interest Paid</th><th>Balance Left</th></tr></thead>
+        <tbody id="scheduleBody"></tbody>
+      </table>
+    </div>
+    <div class="disclaimer">⚠️ <strong>Disclaimer:</strong> Rates are indicative and changeable. Confirm the current rate with Agrani Bank before applying. This calculator gives an estimate using the reducing-balance method; the bank's actual schedule may differ slightly. This is not financial advice.</div>
+  </section>
+
+  <!-- ============ SEO ARTICLE ============ -->
+  <article class="tool-article card">
+    <h2>Agrani Bank Loan Calculator — Everything You Need to Know</h2>
+    <p>Agrani Bank PLC is one of the largest state-owned commercial banks in Bangladesh, with branches in every district of the country. Millions of Bangladeshis rely on Agrani Bank for personal loans, home loans, education loans and business financing. But before you take a loan, you need to know one thing clearly: <strong>how much will you pay every month?</strong> That is exactly what this free Agrani Bank Loan Calculator does. Enter your loan amount, interest rate and tenure, and it instantly shows your monthly EMI (Equated Monthly Instalment), total interest and total payment — using the same reducing-balance formula banks use.</p>
+
+    <h2>Current Agrani Bank Loan Interest Rates (2026)</h2>
+    <p>Interest rates change from time to time, following Bangladesh Bank policy and market conditions. The rates below are the published Agrani Bank rates as of late 2026, confirmed from the bank's own product pages and Bangladesh Bank's lending-rate reports. Always confirm the current rate at your branch before applying.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Loan Product</th><th>Interest Rate</th><th>Max Amount</th><th>Max Tenure</th></tr></thead>
+        <tbody>
+          <tr><td>Personal Loan</td><td>13.40%</td><td>৳20,00,000</td><td>5 years</td></tr>
+          <tr><td>Agrani Abas Home Loan</td><td>13.40%</td><td>৳20,00,000</td><td>12 years</td></tr>
+          <tr><td>General House Building Loan</td><td>13.40%</td><td>৳2,00,00,000</td><td>20 years</td></tr>
+          <tr><td>Any Purpose Loan</td><td>14.40%</td><td>৳5,00,000</td><td>5 years</td></tr>
+          <tr><td>Govt. Employee House Building Loan</td><td>9%</td><td>—</td><td>—</td></tr>
+          <tr><td>Freedom Fighter Loan</td><td>8%</td><td>৳20,00,000</td><td>7 years</td></tr>
+          <tr><td>Loan for Overseas Workers</td><td>11.90%</td><td>৳3,00,000</td><td>18 months</td></tr>
+          <tr><td>Education Loan</td><td>7%</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>State-owned banks like Agrani generally charge lower interest than private banks, which is why their personal loan (13.40%) is often cheaper than the 14–16% charged by many private banks. Special schemes — for government employees, freedom fighters and students — carry even lower rates, from 7% to 9%.</p>
+
+    <h2>What Is EMI and How Is It Calculated?</h2>
+    <p>EMI stands for <strong>Equated Monthly Instalment</strong> — the fixed amount you pay the bank every month until the loan is fully repaid. Each EMI has two parts: a portion repays the principal (the money you borrowed) and a portion pays the interest. In the early months, most of your EMI goes toward interest; in the later months, most of it repays the principal.</p>
+    <p>Banks in Bangladesh calculate EMI on a <strong>reducing-balance</strong> basis, using this formula:</p>
+    <p><strong>EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</strong></p>
+    <p>Here, <strong>P</strong> is the loan amount, <strong>r</strong> is the monthly interest rate (annual rate ÷ 12 ÷ 100), and <strong>n</strong> is the number of monthly instalments. For example, a loan of ৳5,00,000 at 13.40% annual interest for 36 months gives a monthly EMI of about <strong>৳16,943</strong>, a total interest of about <strong>৳1,09,965</strong>, and a total payment of about <strong>৳6,09,965</strong>. You can check this exact example in the calculator above — just select "Personal Loan", enter ৳5,00,000, 13.40% and 3 years.</p>
+
+    <h2>Agrani Bank Loan Types Explained</h2>
+    <h3>Personal Loan</h3>
+    <p>The most popular Agrani Bank loan. Salaried service holders can borrow up to ৳20 lakh for up to 5 years at 13.40%. It is useful for medical expenses, marriage, travel or any personal need. Repayment is through monthly EMI deducted from your salary account.</p>
+    <h3>Home Loans — Agrani Abas and General House Building</h3>
+    <p>Agrani Abas is a house-building loan for rural areas, up to ৳20 lakh for 12 years at 13.40%. The General House Building Loan covers residential and commercial construction up to ৳2 crore for 20 years. Government employees get a special house-building loan at only 9%.</p>
+    <h3>Any Purpose Loan</h3>
+    <p>A flexible small loan of up to ৳5 lakh for 5 years at 14.40%, usable for almost any legitimate purpose without strict end-use monitoring.</p>
+    <h3>Freedom Fighter Loan and Overseas Workers Loan</h3>
+    <p>Freedom fighters and their families can borrow up to ৳20 lakh at just 8% for 7 years. The Loan for Overseas Workers (ALOW) offers ৳50,000 to ৳3,00,000 at 11.90% for 15–18 months to workers going abroad or returning home.</p>
+    <h3>Education Loan</h3>
+    <p>Students can finance higher education at a low 7% interest rate, one of the cheapest education loan rates in Bangladesh.</p>
+
+    <h2>Who Can Apply? Eligibility Criteria</h2>
+    <ul>
+      <li><strong>Age:</strong> Generally 21 to 60 years at loan maturity, depending on the product.</li>
+      <li><strong>Income:</strong> A regular, verifiable income — salary, business income or pension. For personal loans, salaried employees are preferred.</li>
+      <li><strong>Employment:</strong> Permanent service holders, government employees, businessmen and pensioners can apply; requirements vary by product.</li>
+      <li><strong>Account:</strong> You normally need an account with Agrani Bank, or you open one when applying.</li>
+      <li><strong>Credit history:</strong> A clean repayment record and a good CIB (Credit Information Bureau) report improve your chances.</li>
+    </ul>
+
+    <h2>Documents Required</h2>
+    <ul>
+      <li>National ID (NID) card and recent passport-size photographs</li>
+      <li>Salary certificate or income proof (pay slips, bank statement for the last 6–12 months)</li>
+      <li>Employment certificate or trade licence (for businessmen)</li>
+      <li>TIN certificate, if applicable</li>
+      <li>Utility bill copy as address proof</li>
+      <li>Guarantor's NID and photographs (for some loan types)</li>
+      <li>For home loans: land documents, approved building plan, quotation/estimate</li>
+    </ul>
+
+    <h2>How to Apply for an Agrani Bank Loan</h2>
+    <ol>
+      <li><strong>Calculate first:</strong> Use this EMI calculator to find an EMI you can comfortably afford. A common rule is to keep total loan EMIs below 40% of your monthly income.</li>
+      <li><strong>Visit your nearest Agrani Bank branch</strong> and ask for the application form of the loan product you need.</li>
+      <li><strong>Submit the form with documents</strong> listed above.</li>
+      <li><strong>Verification:</strong> The bank verifies your income, employment and CIB report.</li>
+      <li><strong>Approval and disbursement:</strong> Once approved, the loan amount is credited to your account and EMI deduction begins from the next month.</li>
+    </ol>
+
+    <h2>Tips to Reduce Your Loan Cost</h2>
+    <ul>
+      <li><strong>Choose a shorter tenure</strong> if you can afford the EMI — you pay far less total interest.</li>
+      <li><strong>Compare the special schemes:</strong> If you are a government employee or freedom fighter, the 8–9% rates save a lot of money.</li>
+      <li><strong>Pay on time, every time:</strong> Late payments attract penalties and damage your CIB record.</li>
+      <li><strong>Prepay when possible:</strong> Extra payments reduce the principal and the total interest, if the bank allows it without heavy charges.</li>
+      <li><strong>Do not borrow more than you need:</strong> Every extra lakh adds interest. Borrow only what your purpose truly requires.</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What is the current Agrani Bank personal loan interest rate?</summary>
+        <p>As of late 2026, the Agrani Bank personal loan interest rate is <strong>13.40% per annum</strong> on a reducing-balance basis. Rates are changeable, so confirm with the bank before applying.</p>
+      </details>
+      <details>
+        <summary>How much EMI will I pay for a ৳5 lakh Agrani Bank loan?</summary>
+        <p>For a loan of ৳5,00,000 at 13.40% for 3 years (36 months), the monthly EMI is about <strong>৳16,943</strong>. For 5 years (60 months), the EMI drops to about ৳11,423, but the total interest rises. Try the calculator above with your own figures.</p>
+      </details>
+      <details>
+        <summary>What is the maximum loan amount from Agrani Bank?</summary>
+        <p>It depends on the product: personal loans go up to ৳20 lakh, the General House Building Loan up to ৳2 crore, any purpose loans up to ৳5 lakh, and overseas worker loans up to ৳3 lakh. Your income and repayment capacity decide the final amount.</p>
+      </details>
+      <details>
+        <summary>Can I get an Agrani Bank loan without a salary account?</summary>
+        <p>Salaried applicants usually need salary to come through a bank account. Businessmen and pensioners can apply with business income or pension proof instead. Ask your branch which income documents they accept for your loan type.</p>
+      </details>
+      <details>
+        <summary>What is the Agrani Bank home loan interest rate?</summary>
+        <p>The Agrani Abas home loan and General House Building Loan both carry <strong>13.40% per annum</strong>. Government employees get a special house-building loan at <strong>9%</strong>.</p>
+      </details>
+      <details>
+        <summary>Does Agrani Bank charge a processing fee?</summary>
+        <p>Banks usually charge a processing fee and stamp duty on top of interest. The exact fees depend on the loan product and amount — check the bank's current schedule of charges at the branch before signing.</p>
+      </details>
+    </div>
+  </article>
+</main>
+
+<footer class="site">
+  <p>Free tool by <a href="https://github.com/surahdua57-ai">AutoCalc</a> &bull; Agrani Bank Loan Calculator &bull; Rates are indicative — confirm with Agrani Bank before applying.</p>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var LOANS=[
+ {name:'Personal Loan',rate:13.40,max:2000000,maxYears:5,note:'Up to ৳20,00,000 &bull; up to 5 years &bull; for salaried service holders'},
+ {name:'Agrani Abas Home Loan',rate:13.40,max:2000000,maxYears:12,note:'Up to ৳20,00,000 &bull; up to 12 years &bull; house building in rural areas'},
+ {name:'General House Building Loan',rate:13.40,max:20000000,maxYears:20,note:'Up to ৳2,00,00,000 &bull; up to 20 years &bull; residential & commercial construction'},
+ {name:'Any Purpose Loan',rate:14.40,max:500000,maxYears:5,note:'Up to ৳5,00,000 &bull; up to 5 years &bull; flexible use for any legitimate purpose'},
+ {name:'Govt. Employee House Building Loan',rate:9.00,max:20000000,maxYears:20,note:'Special 9% rate for government employees &bull; house building'},
+ {name:'Freedom Fighter Loan',rate:8.00,max:2000000,maxYears:7,note:'Up to ৳20,00,000 &bull; up to 7 years &bull; for freedom fighters and families'},
+ {name:'Loan for Overseas Workers (ALOW)',rate:11.90,max:300000,maxYears:2,min:50000,note:'৳50,000 – ৳3,00,000 &bull; 15–18 months &bull; for workers going abroad or returning'},
+ {name:'Education Loan',rate:7.00,max:2000000,maxYears:10,note:'Low 7% rate for higher education &bull; students in Bangladesh and abroad'}
+];
+var $=function(id){return document.getElementById(id)};
+var typeEl=$('loanType'),amountEl=$('amount'),amountRange=$('amountRange'),rateEl=$('rate'),
+    tenureEl=$('tenure'),tenureRange=$('tenureRange'),infoEl=$('loanInfo'),
+    yearsBtn=$('tenureYearsBtn'),monthsBtn=$('tenureMonthsBtn');
+var tenureUnit='years';
+
+LOANS.forEach(function(l,i){
+  var o=document.createElement('option');o.value=i;
+  o.textContent=l.name+' — '+l.rate.toFixed(2)+'%';
+  typeEl.appendChild(o);
+});
+
+function fmt(n){return Math.round(n).toLocaleString('en-IN');}
+function clamp(v,lo,hi){return Math.min(hi,Math.max(lo,v));}
+
+function applyLoanType(){
+  var l=LOANS[+typeEl.value];
+  rateEl.value=l.rate.toFixed(2);
+  infoEl.innerHTML='<b>'+l.name+'</b> — '+l.rate.toFixed(2)+'% per annum. '+l.note+'.';
+  var maxAmt=l.max||2000000, minAmt=l.min||50000;
+  amountRange.min=minAmt; amountRange.max=maxAmt;
+  amountEl.max=maxAmt; amountEl.min=minAmt;
+  $('amountHint').textContent='(Max ৳'+fmt(maxAmt)+')';
+  var amt=clamp(+amountEl.value||0,minAmt,maxAmt);
+  amountEl.value=amt; amountRange.value=amt;
+  var maxMonths=(l.maxYears||5)*12;
+  tenureRange.max=maxMonths;
+  $('tenureHint').textContent=tenureUnit==='years'?'(Up to '+(l.maxYears||5)+' years)':'(Up to '+maxMonths+' months)';
+  var curMonths=tenureUnit==='years'?((+tenureEl.value||1)*12):(+tenureEl.value||12);
+  curMonths=clamp(curMonths,1,maxMonths);
+  setTenureFromMonths(curMonths);
+  calculate();
+}
+
+function setTenureFromMonths(m){
+  if(tenureUnit==='years'){tenureEl.value=Math.max(1,Math.round(m/12));}
+  else{tenureEl.value=m;}
+  tenureRange.value=m;
+}
+
+function getMonths(){
+  var t=+tenureEl.value||0;
+  return tenureUnit==='years'?Math.max(1,Math.round(t*12)):Math.max(1,Math.round(t));
+}
+
+function calculate(){
+  var P=+amountEl.value||0;
+  var annual=+rateEl.value||0;
+  var n=getMonths();
+  var r=annual/12/100;
+  var emi;
+  if(P<=0||n<=0){emi=0;}
+  else if(r===0){emi=P/n;}
+  else{var f=Math.pow(1+r,n);emi=P*r*f/(f-1);}
+  var total=emi*n;
+  var interest=total-P;
+  $('emiOut').textContent=fmt(emi);
+  $('perOut').textContent='per month for '+n+' months';
+  $('principalOut').textContent=fmt(P);
+  $('interestOut').textContent=fmt(interest);
+  $('totalOut').textContent=fmt(total);
+  $('monthsOut').textContent=n;
+  var pctP=total>0?Math.round(P/total*100):100;
+  var pctI=100-pctP;
+  $('barP').style.width=pctP+'%';
+  $('barI').style.width=pctI+'%';
+  $('pctP').textContent=pctP+'%';
+  $('pctI').textContent=pctI+'%';
+  renderSchedule(P,r,emi,n);
+}
+
+function renderSchedule(P,r,emi,n){
+  var body=$('scheduleBody');body.innerHTML='';
+  var bal=P, year=1, yP=0, yI=0, m=0;
+  function pushRow(){
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td>Year '+year+'</td><td>৳ '+fmt(yP)+'</td><td>৳ '+fmt(yI)+'</td><td>৳ '+fmt(Math.max(0,bal))+'</td>';
+    body.appendChild(tr);
+  }
+  while(m<n){
+    var intr=bal*r;
+    var prin=emi-intr;
+    if(prin>bal){prin=bal;}
+    bal-=prin; yP+=prin; yI+=intr; m++;
+    if(m%12===0||m===n){pushRow();year++;yP=0;yI=0;}
+  }
+  if(body.children.length===0){
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td colspan="4" style="text-align:center;color:#5b6b60">Enter a loan amount and tenure to see the schedule.</td>';
+    body.appendChild(tr);
+  }
+}
+
+typeEl.addEventListener('change',applyLoanType);
+amountEl.addEventListener('input',function(){
+  var v=+amountEl.value||0;
+  amountRange.value=clamp(v,+amountRange.min,+amountRange.max);
+  calculate();
+});
+amountRange.addEventListener('input',function(){
+  amountEl.value=amountRange.value; calculate();
+});
+rateEl.addEventListener('input',calculate);
+tenureEl.addEventListener('input',function(){
+  var m=getMonths();
+  tenureRange.value=clamp(m,1,+tenureRange.max);
+  calculate();
+});
+tenureRange.addEventListener('input',function(){
+  setTenureFromMonths(+tenureRange.value); calculate();
+});
+yearsBtn.addEventListener('click',function(){
+  if(tenureUnit!=='years'){
+    var m=getMonths(); tenureUnit='years';
+    yearsBtn.classList.add('active'); monthsBtn.classList.remove('active');
+    tenureEl.value=Math.max(1,Math.round(m/12));
+    applyLoanType();
+  }
+});
+monthsBtn.addEventListener('click',function(){
+  if(tenureUnit!=='months'){
+    var m=getMonths(); tenureUnit='months';
+    monthsBtn.classList.add('active'); yearsBtn.classList.remove('active');
+    tenureEl.value=m;
+    applyLoanType();
+  }
+});
+
+applyLoanType();
+})();
+</script>
+</body>
+</html>
